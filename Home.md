@@ -1,1 +1,1 @@
-Welcome to the look-at-this wiki!
+Welcome to the search-for-this wiki!
