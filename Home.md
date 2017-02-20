@@ -83,3 +83,4 @@ It includes the 'Evaluator' class for evaluation (Q-plotting, path-plotting, ...
 The basic classes of 'Actions', 'Scenario' and 'State' are included in the 'sft' package itself. These define possible actions, the composition of a scenario and a state of the agent for usage within other packages of simulators, runners and more.
 
 ### main repository scripts
+The main repository holds scripts to run an experiment ('run_trainer.py'), to run the tester on a conducted experiment ('run_tester.py'), to evaluate intermediate results while training agents within a conducted experiment ('evaluate-exp.py') and a script that can be configured to plot the maximum and minimum weights (when logged) of the agent neural network ('plot_weights.py').
