@@ -71,14 +71,15 @@ The logger classes defined here are used to log the agents behavior, parameters,
 As explained in the usage section experiments that shall be run, are copied here with there configuration files.
 
 ### sft.config-sample
-This composes recent example experiment configuration folder ('exp') and older versions of different rewards and agents using keras models.
+This package is composed of a recent example for an experiment configuration folder ('exp') and older versions of different rewards and agents using keras models.
 
 ### sft.config_test
 The package is just used by the tester, to copy some configuration files of agent and world here and should not be edited. This is done automatically by the tester class instance.
 
 ### sft.eval
-
+It includes the 'Evaluator' class for evaluation (Q-plotting, path-plotting, ...) of different parameters and results. Furthermore the subpackage 'visual' holds older code (now unused) for plotting and is just included for completeness. 
 
 ### sft basic classes
+The basic classes of 'Actions', 'Scenario' and 'State' are included in the 'sft' package itself. These define possible actions, the composition of a scenario and a state of the agent for usage within other packages of simulators, runners and more.
 
 ### main repository scripts
