@@ -50,24 +50,34 @@ Different classes of action histories (ah) are defined here. They range from no 
 Classes for our neural network models in keras and lasagne as well as the basic definition of these models within the 'DeepQModel' class are implemented here.
 
 ### sft.sim
+This package features different types of world generators. These range from world generators that just load predefined worlds like the 'PathWorldLoader' to ones that randomly generate paths and target positions ('PathWorldGenerator').
 
 ### sft.sampler
+The sampler package includes classes for different sampling strategies of the starting position of the agent within a path world. These are e.g. just a normal random sampler ('Simple'), one that just returns a single position ('SinglePoint') and a sampler with expanding radius of the sampled region around the target ('Expansive').
 
 ### sft.reward
+Different reward classes are part of this package, featuring the normal reward at just at the target ('TargetMiddle'), a class that can be configured to give rewards/punishments at certain occasions ('StateReward') and others.
 
 ### sft.eps
+The continuous udpate of the epsilon, that decides whether an agent performs a random action, is defined within the classes among this package.
 
 ### sft.runner
+The parent class 'Runner' is inherited by the classes 'Tester' and 'Trainer' which are used for training and testing the agents within there path world environment.
 
 ### sft.log
+The logger classes defined here are used to log the agents behavior, parameters, results and created worlds to defined locations in the 'tmp/logs' folder.
 
 ### sft.config
+As explained in the usage section experiments that shall be run, are copied here with there configuration files.
 
 ### sft.config-sample
+This composes recent example experiment configuration folder ('exp') and older versions of different rewards and agents using keras models.
 
 ### sft.config_test
+The package is just used by the tester, to copy some configuration files of agent and world here and should not be edited. This is done automatically by the tester class instance.
 
 ### sft.eval
+
 
 ### sft basic classes
 
