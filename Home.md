@@ -34,31 +34,34 @@ The results, Q-values or paths from the training can also be visualized by using
 
 ## Software structure
 
-### Packages overview
+The following section gives a short overview of the actual package and sub-package structure of the sft project.
 
-#### sft.agent
+### sft.agent
 
-##### sft.agent.ah
+#### sft.agent.ah
 
-##### sft.agent.model
+#### sft.agent.model
 
-#### sim
+### sft.sim
 
-#### sampler
+### sft.sampler
 
-#### reward
+### sft.reward
 
-#### eps
+### sft.eps
 
-#### runner
+### sft.runner
 
-#### log
+### sft.log
 
-#### config
+### sft.config
 
-#### config-sample
+### sft.config-sample
 
-#### config_test
+### sft.config_test
 
-#### eval
+### sft.eval
 
+### sft basic classes
+
+### main repository scripts
