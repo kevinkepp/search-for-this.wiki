@@ -41,10 +41,13 @@ The results, Q-values or paths from the training can also be visualized by using
 The following section gives a short overview of the actual package and sub-package structure of the sft project.
 
 ### sft.agent
+Here all different types of agent-classes are defined. The most recent are 'DeepQAgentGPUReplay' and 'DeepQAgentGPUPropReplay' which should be used with corresponding lasagne models. Further classes are parent classes like 'RobotAgent.py' and many older versions based on models implemented in keras (which are still included for completeness).
 
 #### sft.agent.ah
+Different classes of action histories (ah) are defined here. They range from no ah over the mostly used running average ah to a normed sum ah.
 
 #### sft.agent.model
+Classes for our neural network models in keras and lasagne as well as the basic definition of these models within the 'DeepQModel' class are implemented here.
 
 ### sft.sim
 
