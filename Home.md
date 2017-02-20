@@ -8,15 +8,25 @@ The goal is to construct an agent that is able to navigate different types of pa
 
 Therefore the agent should learn to systematically follow the path and locate the target.
 
+For a detailed explanation of the usage and software structure see corresponding wiki sites. The subsequent section will give a short overview.
+
 ## Usage
 
-shortly:
-- how to configure an experiment
-- how to train agents
-- how to test agents
-- how to evaluate train/test runs
+### How to configure an experiment?
+Copy the folder 'exp' from the package 'config-sample' to the package 'config'. Then insert your wished configuration within the copied files. For configuration of the environment edit 'world.py', for the agent and model edit 'agenttype.py'. You can also copy 'agenttype.py' and/or rename it to train many different agents on the same environment consecutively.
 
-more details on a separate page for each point
+### How to configure the environment?
+Within the 'world.py' you can configure the environment. Several settings can be set like the number of epochs, size of the world, size of the view of the agent, which starting position sampler and most important which generator for the world should be used. For many of these settings it is necessary to import the corresponding class from the packages in the overall sft package.
+
+### How to configure the agent?
+Within the 'agenttype.py' 
+
+### How to start the experiment?
+
+### What happens when the agent gets trained?
+
+### How can the trained agents now be tested and evaluated?
+
 
 ## Software structure
 
