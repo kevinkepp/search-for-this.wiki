@@ -34,5 +34,31 @@ The results, Q-values or paths from the training can also be visualized by using
 
 ## Software structure
 
-- shortly explain each package and its content
-- for details perhaps a detailed package / class page in wiki
+### Packages overview
+
+#### sft.agent
+
+##### sft.agent.ah
+
+##### sft.agent.model
+
+#### sim
+
+#### sampler
+
+#### reward
+
+#### eps
+
+#### runner
+
+#### log
+
+#### config
+
+#### config-sample
+
+#### config_test
+
+#### eval
+
