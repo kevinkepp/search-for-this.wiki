@@ -8,9 +8,7 @@ The goal is to construct an agent that is able to navigate different types of pa
 
 Therefore the agent should learn to systematically follow the path and locate the target.
 
-For a detailed explanation of the usage and software structure see corresponding wiki sites. The subsequent section will give a short overview.
-
-
+Take a look at the wiki subpages for how to use our program code and a description of our [software architecture](https://github.com/kevinkepp/search-for-this/wiki/Software-Architecture).
 
 ## Usage
 
