@@ -73,5 +73,5 @@ For generating environments we use the [`PathWorldGenerator`](https://github.com
 The parameters of the `PathWorldGenerator` determine the nature of the paths visible in the generated environment.
 
 ### Epsilon Annealing for the Epsilon-Greedy Strategies
-
-### Experiment Configurations
+The [`Update`](https://github.com/kevinkepp/search-for-this/blob/master/sft/eps/Update.py) class represents an update step for the annealing of the epsilon parameter used for the epsilon-greedy strategy over the number of training episodes.
+For our experiments we used the [`Linear`](https://github.com/kevinkepp/search-for-this/blob/master/sft/eps/Linear.py) class in order to anneal epsilon linearly over the number of episodes.
