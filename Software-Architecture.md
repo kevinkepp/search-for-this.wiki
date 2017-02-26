@@ -20,14 +20,34 @@ The following table gives a short overview of the actual package and sub-package
 
 ## Major Components
 
-### sft.agent
-Here all different types of agent-classes are defined. The most recent are 'DeepQAgentGPUReplay' and 'DeepQAgentGPUPropReplay' which should be used with corresponding lasagne models. Further classes are parent classes like 'RobotAgent.py' and many older versions based on models implemented in keras (which are still included for completeness).
+### Agents
+Agents interact with the environment by choosing actions and receiving feedback.
+All agents have to inherit from the [`RobotAgent`](https://github.com/kevinkepp/search-for-this/blob/master/sft/agent/RobotAgent.py) class.
+It describes the interaction with the environment using `chooseAction` and `incorporate_reward` functions.
 
-#### sft.agent.ah
-Different classes of action histories (ah) are defined here. They range from no ah over the mostly used running average ah to a normed sum ah.
+For our final experiments we used the classes [`DeepQAgentGpu`](https://github.com/kevinkepp/search-for-this/blob/master/sft/agent/DeepQAgentGpu.py) and [`DeepQAgentGpuPropReplay`](https://github.com/kevinkepp/search-for-this/blob/master/sft/agent/DeepQAgentGpuPropReplay.py). 
+Both use a neural network model to approximate a value function in order to find the best behaviour policy.
+Also, both agents can leverage an 'action history' memory in order to improve their predictions.
+The model and action history are provided to the agent through the consutrctor, together with oder parameters such as the size of the experience replay buffer and the observation view size.
 
-#### sft.agent.model
-Classes for our neural network models in keras and lasagne as well as the basic definition of these models within the 'DeepQModel' class are implemented here.
+### Models
+All models used by agents to predict Q-values, i.e. approximate a value function, have to inherit from the [`DeepQModel`](https://github.com/kevinkepp/search-for-this/blob/master/sft/agent/model/DeepQModel.py) class. 
+It describes the training of the network and the predictions using `predict_qs` and `update_qs` functions.
+A model can also be saved, loaded and cloned.
+
+Both agent classes mentioned previously use the [`LasagneMlpModel`](https://github.com/kevinkepp/search-for-this/blob/master/sft/agent/model/LasagneMlpModel.py) class to represent a multi-layer neural network.
+Here we use the [Lasagne](http://lasagne.readthedocs.io/en/latest/) framework for building, training, and using the network for predictions.
+The network architecture (as defined in the configuration files) is given in the constructor, together with necessary hyperparameters such as which optimization method to use and the regularization factor.
+
+### Action Histories
+All action history implementation have to inherit from the [`ActionHistory`](https://github.com/kevinkepp/search-for-this/blob/master/sft/agent/ah/ActionHistory.py) class.
+It defines a `get_history` function which returns a summary of all past actions executed by the agent as described in our paper.
+The average action history used in our main experiments is described in the [`RunningAvg`](https://github.com/kevinkepp/search-for-this/blob/master/sft/agent/ah/RunningAvg.py) class.
+
+### Reward
+
+
+### Trainer and Tester
 
 ### sft.sim
 This package features different types of world generators. These range from world generators that just load predefined worlds like the 'PathWorldLoader' to ones that randomly generate paths and target positions ('PathWorldGenerator').
