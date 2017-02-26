@@ -1,6 +1,24 @@
-## Software structure
+## Project Structure
 
-The following section gives a short overview of the actual package and sub-package structure of the sft project.
+The following table gives a short overview of the actual package and sub-package structure of the sft project.
+
+| Package | Description |
+| --- | --- |
+| sft.agent | Agent classes |
+| sft.agent.ah | Classes for action history implementations |
+| sft.agent.model | Neural network model classes used by the agents |
+| sft.config | Configuration files for current experiments |
+| sft.config-samples | Sample experiment configurations |
+| sft.config_test | Temporary directory for configurations of experiments currently being tested |
+| sft.eps | Classes for epsilon-greedy strategy implementations |
+| sft.eval | Classes for evaluation and visualization of experimental results |
+| sft.log | Classes for logging intermediate results during experimentation | 
+| sft.reward | Classes for reward function implementations |
+| sft.runner | Classes for training and testing agents during experiments | 
+| sft.sampler | Classes for starting position sampling strategies in simulated environments |
+| sft.sim | Classes for managing simulated environments |
+
+## Major Components
 
 ### sft.agent
 Here all different types of agent-classes are defined. The most recent are 'DeepQAgentGPUReplay' and 'DeepQAgentGPUPropReplay' which should be used with corresponding lasagne models. Further classes are parent classes like 'RobotAgent.py' and many older versions based on models implemented in keras (which are still included for completeness).
