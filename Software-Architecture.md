@@ -45,9 +45,23 @@ It defines a `get_history` function which returns a summary of all past actions 
 The average action history used in our main experiments is described in the [`RunningAvg`](https://github.com/kevinkepp/search-for-this/blob/master/sft/agent/ah/RunningAvg.py) class.
 
 ### Reward
-
+Agent receive rewards based on their actions in certain states.
+All implementations of reward strategies have to inherit from the [`Reward`](https://github.com/kevinkepp/search-for-this/blob/master/sft/reward/Reward.py) class.
+It defines a `get_reward` function which returns a scalar reward based on the current state of the environment.
+For our experiements we mainly used the [`TargetMiddle`](https://github.com/kevinkepp/search-for-this/blob/master/sft/reward/TargetMiddle.py) class which distinguishes between whether the target is centered within the agent's observation or not.
 
 ### Trainer and Tester
+The [`Trainer`](https://github.com/kevinkepp/search-for-this/blob/master/sft/runner/Trainer.py) and [`Tester`](https://github.com/kevinkepp/search-for-this/blob/master/sft/runner/Tester.py) classes both inherit from the [`Runner`](https://github.com/kevinkepp/search-for-this/blob/master/sft/runner/Runner.py) class.
+They manage the conduction of trials in which the agent navigates the environment based on the action it chooses to execute.
+
+The Trainer provides the agent with rewards during the trial whereas the Tester doesn't.
+Also, the trainer uses the [samling mechanism](https://github.com/kevinkepp/search-for-this/tree/master/sft/sampler) to determine starting positions of the agent whereas the Tester can leverage a predefined test set of environments.
+
+Both classes use the [`Simulator`](https://github.com/kevinkepp/search-for-this/blob/master/sft/sim/Simulator.py) class to maintain the state of the environment and simulate the displacement of the agent. 
+Furthermore, the [logging framework](https://github.com/kevinkepp/search-for-this/tree/master/sft/log) is used store the starting state of the environment as well as the course of actions the agent took.
+Also, Q-values, reward values and weights of the neural network are stored.
+
+...
 
 ### sft.sim
 This package features different types of world generators. These range from world generators that just load predefined worlds like the 'PathWorldLoader' to ones that randomly generate paths and target positions ('PathWorldGenerator').
