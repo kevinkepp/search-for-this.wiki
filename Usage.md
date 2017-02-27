@@ -21,7 +21,7 @@ In order to analyze the training results of the agents you can run the 'run_test
 The results, Q-values or paths from the training can also be visualized by using the 'evaluate-exp.py' script. Again you have to set the path to the experiment log folder and what to visualize. This can be helpful e.g. to assess if Q-values are overestimated.
 
 Short summary to configure and run an experiment and evaluate the agents:
-1) Copy config experiment folder from [`config-sample`](https://github.com/kevinkepp/search-for-this/blob/master/sft/config-sample) to your [`config`](https://github.com/kevinkepp/search-for-this/blob/master/sft/config) and adapt the config files to your needs
-2) Run trainer with `python run_trainer.py` executed within the repository main directory
-3) Configure the [`run_tester.py`](https://github.com/kevinkepp/search-for-this/blob/master/run_tester.py)
-4) Run tester with `python run_tester.py` executed within the repository main directory
+1. Copy config experiment folder from [`config-sample`](https://github.com/kevinkepp/search-for-this/blob/master/sft/config-sample) to your [`config`](https://github.com/kevinkepp/search-for-this/blob/master/sft/config) and adapt the config files to your needs
+2. Run trainer with `python run_trainer.py` executed within the repository main directory
+3. Configure the [`run_tester.py`](https://github.com/kevinkepp/search-for-this/blob/master/run_tester.py)
+4. Run tester with `python run_tester.py` executed within the repository main directory
