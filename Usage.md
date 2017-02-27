@@ -1,5 +1,3 @@
-# Usage
-
 ## Short summary to configure and run an experiment and evaluate the agents:
 
 1. Copy config experiment folder from [`config-sample`](https://github.com/kevinkepp/search-for-this/blob/master/sft/config-sample) to your [`config`](https://github.com/kevinkepp/search-for-this/blob/master/sft/config) and adapt the config files to your needs
