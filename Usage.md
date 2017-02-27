@@ -19,3 +19,9 @@ The loggers create a 'tmp/logs' folder within the local repository and a folder 
 In order to analyze the training results of the agents you can run the 'run_tester.py' script. There you have to specify the path to the created log folder of the experiment that should be analyzed. You can further specify what to have a look on (e.g. the performance results or the paths the agents took), just uncomment or comment the corresponding lines out. For that you also need to create and specify a test set of worlds and starting positions for your experiment. On these each agent is run at specific training intervals. Subsequently a new subfolder 'tester' is created. It includes the results of these runs for each agent, the used worlds and whatever you specify. 
 
 The results, Q-values or paths from the training can also be visualized by using the 'evaluate-exp.py' script. Again you have to set the path to the experiment log folder and what to visualize. This can be helpful e.g. to assess if Q-values are overestimated.
+
+Short summary to configure and run an experiment and evaluate the agents:
+1) Copy config experiment folder from [`config-sample`](https://github.com/kevinkepp/search-for-this/blob/master/sft/config-sample) to your [`config`](https://github.com/kevinkepp/search-for-this/blob/master/sft/config) and adapt the config files to your needs
+2) Run trainer with `python run_trainer.py` executed within the repository main directory
+3) Configure the [`run_tester.py`](https://github.com/kevinkepp/search-for-this/blob/master/run_tester.py)
+4) Run tester with `python run_tester.py` executed within the repository main directory
